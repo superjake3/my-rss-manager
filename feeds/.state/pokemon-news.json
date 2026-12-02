@@ -1,8 +1,64 @@
 {
   "site_id": "pokemon-news",
   "site_name": "포켓몬 본가 소식",
-  "updated_at": "2026-12-01T12:39:02.946224+00:00",
+  "updated_at": "2026-12-02T11:24:49.644512+00:00",
   "items": [
+    {
+      "title": "「비기너즈 팩」에 대해",
+      "url": "https://news.pokemon-home.com/ko/page/888.html",
+      "date": 1796194800,
+      "description": "소식",
+      "source_id": "888",
+      "pub_date": ""
+    },
+    {
+      "title": "「Global Challenge 2027 III」 개최!",
+      "url": "https://news.pokemon-home.com/ko/page/887.html",
+      "date": 1796194800,
+      "description": "온라인 대회",
+      "source_id": "887",
+      "pub_date": ""
+    },
+    {
+      "title": "「Monthly Challenge Series 2026.12」 개최!",
+      "url": "https://news.pokemon-home.com/ko/page/886.html",
+      "date": 1796194800,
+      "description": "온라인 대회",
+      "source_id": "886",
+      "pub_date": ""
+    },
+    {
+      "title": "배틀 패스 「시즌 M-9」에 대해",
+      "url": "https://news.pokemon-home.com/ko/page/885.html",
+      "date": 1796194800,
+      "description": "배틀 패스",
+      "source_id": "885",
+      "pub_date": ""
+    },
+    {
+      "title": "「랭크배틀 시즌 M-9」 개최 중!",
+      "url": "https://news.pokemon-home.com/ko/page/884.html",
+      "date": 1796194800,
+      "description": "랭크배틀",
+      "source_id": "884",
+      "pub_date": ""
+    },
+    {
+      "title": "스탠더드 셀렉트 M-D에 대해",
+      "url": "https://news.pokemon-home.com/ko/page/883.html",
+      "date": 1796194800,
+      "description": "셀렉트",
+      "source_id": "883",
+      "pub_date": ""
+    },
+    {
+      "title": "12월 2일(수) 「Pokémon Champions」 업데이트 데이터 배포 안내",
+      "url": "https://news.pokemon-home.com/ko/page/882.html",
+      "date": 1796194800,
+      "description": "점검",
+      "source_id": "882",
+      "pub_date": ""
+    },
     {
       "title": "점검 실시 알림",
       "url": "https://news.pokemon-home.com/ko/page/881.html",
@@ -36,7 +92,7 @@
       "pub_date": ""
     },
     {
-      "title": "「레귤레이션 M-D」에 대해",
+      "title": "「레귤레이션 M-D」에 대해(12월 2일 갱신)",
       "url": "https://news.pokemon-home.com/ko/page/878.html",
       "date": 1795572000,
       "description": "레귤레이션",
@@ -420,7 +476,7 @@
       "pub_date": ""
     },
     {
-      "title": "「포켓몬 트레이너스 컵 2027」 개최 개요",
+      "title": "「포켓몬 트레이너스 컵 2027」 개최 개요(12월 2일 갱신)",
       "url": "https://news.pokemon-home.com/ko/page/833.html",
       "date": 1788933600,
       "description": "소식",
@@ -812,7 +868,7 @@
       "pub_date": ""
     },
     {
-      "title": "멤버십에 추가되는 배틀 음악에 대해 (9월 9일 갱신)",
+      "title": "멤버십에 추가되는 배틀 음악에 대해(12월 2일 갱신)",
       "url": "https://news.pokemon-home.com/ko/page/783.html",
       "date": 1781676000,
       "description": "소식",
