@@ -1,8 +1,16 @@
 {
   "site_id": "pokemon-news",
   "site_name": "포켓몬 본가 소식",
-  "updated_at": "2026-12-03T13:59:44.194637+00:00",
+  "updated_at": "2026-12-04T08:27:59.588281+00:00",
   "items": [
+    {
+      "title": "굽이치는물결&무쇠잎새가 재등장 중!",
+      "url": "https://news.pokemon-home.com/ko/page/892.html",
+      "date": 1796342400,
+      "description": "기타 게임",
+      "source_id": "892",
+      "pub_date": ""
+    },
     {
       "title": "「비기너즈 팩」에 대해",
       "url": "https://news.pokemon-home.com/ko/page/888.html",
