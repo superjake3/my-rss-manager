@@ -1,8 +1,16 @@
 {
   "site_id": "pokemon-news",
   "site_name": "포켓몬 본가 소식",
-  "updated_at": "2026-12-09T13:50:58.200543+00:00",
+  "updated_at": "2026-12-10T04:45:38.287307+00:00",
   "items": [
+    {
+      "title": "점검 종료 알림",
+      "url": "https://news.pokemon-home.com/ko/page/905.html",
+      "date": 1796875200,
+      "description": "점검",
+      "source_id": "905",
+      "pub_date": ""
+    },
     {
       "title": "굽이치는물결&무쇠잎새가 재등장 중!",
       "url": "https://news.pokemon-home.com/ko/page/892.html",
