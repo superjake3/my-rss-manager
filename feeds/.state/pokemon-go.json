@@ -1,7 +1,7 @@
 {
   "site_id": "pokemon-go",
   "site_name": "Pokemon GO 공식 뉴스",
-  "updated_at": "2026-12-10T20:24:15.997244+00:00",
+  "updated_at": "2026-12-11T10:42:11.065418+00:00",
   "items": [
     {
       "title": "올가을 수원에서 만나요! “Pokémon GO 와일드 에리어: 글로벌” 기념 한국 현장 이벤트",
@@ -430,6 +430,14 @@
     {
       "title": "\"새해 이벤트\"로 2027년의 시작을 기념하세요!",
       "url": "https://pokemongo.com/ko/news/new-years-2027",
+      "date": "",
+      "description": "",
+      "source_id": "",
+      "pub_date": ""
+    },
+    {
+      "title": "화석포켓몬의 세계로 떠나는 특별한 탐험! “포켓몬 화석 박물관 in 광주” 이벤트에서 만나요!",
+      "url": "https://pokemongo.com/ko/news/ko-fossil-museum",
       "date": "",
       "description": "",
       "source_id": "",
