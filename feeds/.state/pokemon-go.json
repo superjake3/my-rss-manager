@@ -1,7 +1,7 @@
 {
   "site_id": "pokemon-go",
   "site_name": "Pokemon GO 공식 뉴스",
-  "updated_at": "2026-12-14T14:59:11.338774+00:00",
+  "updated_at": "2026-12-15T11:50:57.974206+00:00",
   "items": [
     {
       "title": "올가을 수원에서 만나요! “Pokémon GO 와일드 에리어: 글로벌” 기념 한국 현장 이벤트",
@@ -438,6 +438,22 @@
     {
       "title": "화석포켓몬의 세계로 떠나는 특별한 탐험! “포켓몬 화석 박물관 in 광주” 이벤트에서 만나요!",
       "url": "https://pokemongo.com/ko/news/ko-fossil-museum",
+      "date": "",
+      "description": "",
+      "source_id": "",
+      "pub_date": ""
+    },
+    {
+      "title": "1월의 최신 정보 & 게임 플레이 및 편의성 업데이트",
+      "url": "https://pokemongo.com/ko/news/monthly-content-update-jan2027",
+      "date": "",
+      "description": "",
+      "source_id": "",
+      "pub_date": ""
+    },
+    {
+      "title": "2027년 1월 커뮤니티 데이(복각): 나무지기",
+      "url": "https://pokemongo.com/ko/news/communitydayclassic-treecko-jan-2027",
       "date": "",
       "description": "",
       "source_id": "",
