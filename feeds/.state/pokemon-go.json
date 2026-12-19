@@ -1,7 +1,7 @@
 {
   "site_id": "pokemon-go",
   "site_name": "Pokemon GO 공식 뉴스",
-  "updated_at": "2026-12-18T21:22:46.743366+00:00",
+  "updated_at": "2026-12-19T00:56:46.468768+00:00",
   "items": [
     {
       "title": "올가을 수원에서 만나요! “Pokémon GO 와일드 에리어: 글로벌” 기념 한국 현장 이벤트",
@@ -494,6 +494,14 @@
     {
       "title": "\"낚시하러 갑시다\" 이벤트에서 팀원들과 함께 처음으로 등장하는 \"약어리\"를 만나보세요!",
       "url": "https://pokemongo.com/ko/news/gone-fishing-2027",
+      "date": "",
+      "description": "",
+      "source_id": "",
+      "pub_date": ""
+    },
+    {
+      "title": "Pokémon GO Tour: 알로라지방 동안 인공포켓몬 \"타입:널\"과 \"실버디\"가 \"Pokémon GO\"에 상륙합니다!",
+      "url": "https://pokemongo.com/ko/news/type-null-and-silvally",
       "date": "",
       "description": "",
       "source_id": "",
